@@ -5,7 +5,7 @@
     - [gamepad.launch](https://github.com/ufrj-nautilus/control/blob/nodes_auv_gnc/launch/gamepad.launch) 
     - [gnc_trajectory.launch](https://github.com/ufrj-nautilus/control/blob/nodes_auv_gnc/launch/gnc_trajectory.launch) 
     - [joystick.launch](https://github.com/ufrj-nautilus/control/blob/nodes_auv_gnc/launch/joystick.launch)
-  - [Param](https://github.com/ufrj-nautilus/control/tree/nodes_auv_gnc/param)
+  - [Param](https://github.com/ufrj-nautilus/auv_gnc/wiki/Param)
     - [control.yaml](https://github.com/ufrj-nautilus/control/blob/nodes_auv_gnc/param/control.yaml) 
     - [filter.yaml](https://github.com/ufrj-nautilus/control/blob/nodes_auv_gnc/param/filter.yaml) 
     - [gamepad.yaml](https://github.com/ufrj-nautilus/control/blob/nodes_auv_gnc/param/gamepad.yaml) 
