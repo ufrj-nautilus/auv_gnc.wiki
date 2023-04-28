@@ -10,7 +10,7 @@
     - [filter.yaml](https://github.com/ufrj-nautilus/control/blob/nodes_auv_gnc/param/filter.yaml) 
     - [gamepad.yaml](https://github.com/ufrj-nautilus/control/blob/nodes_auv_gnc/param/gamepad.yaml) 
     - [joystick.yaml](https://github.com/ufrj-nautilus/control/blob/nodes_auv_gnc/param/joystick.yaml)
-  - [Scripts](https://github.com/ufrj-nautilus/control/tree/nodes_auv_gnc/scripts)
+  - [Scripts](https://github.com/ufrj-nautilus/auv_gnc/wiki/Scripts)
     - [tests](https://github.com/ufrj-nautilus/control/tree/nodes_auv_gnc/scripts/tests)
       - [test_comunication_node.py](https://github.com/ufrj-nautilus/control/blob/nodes_auv_gnc/scripts/tests/test_comunication_node.py)
       - [test_sensor_publishers.py](https://github.com/ufrj-nautilus/control/blob/nodes_auv_gnc/scripts/tests/test_sensor_publishers.py)
