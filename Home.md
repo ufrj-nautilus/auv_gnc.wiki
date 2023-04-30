@@ -28,6 +28,8 @@ O PID tem três componentes principais:
 
 Na imagem, o $\tau(t)$ é a nossa entrada que é subtraída do feedback que vem da saída $y(t)$ e depois passa pelo PID, que é dividido em três etapas que no fim são somadas e resulta na nossa saída, que envia novamente um feedback em um loop até termos a saída mais precisa que queremos.
 
+### LQR
+
 ### auv_gnc
 
 
